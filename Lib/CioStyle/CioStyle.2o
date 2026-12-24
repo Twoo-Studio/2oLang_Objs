@@ -13,10 +13,11 @@
 //  You should have received a copy of the GNU General Public License
 //  along with this program. If not, see <https://www.gnu.org/licenses/>.
 
-define string printf(str) {
-    msg str;
+define void printf(string a) {
+    msg a;
 }
 
-define string scanf(contents) {
-    input contents;
+define void scanf(string a) {
+    input = a;
+    input a;
 }
